@@ -3,14 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OnCARE</title>
-  <link rel="canonical" href="https://connie4-beep.github.io/main_web/oncare/">
+  <title>OnCARE Case Study | Connie Zhang</title>
+  <meta name="description" content="An exploratory Chrome extension for trying optional interventions while people browse Instagram.">
+  <meta name="theme-color" content="#FAFAF7">
+  <link rel="canonical" href="https://connie4-beep.github.io/main_web/oncare">
   <script>
-    window.location.replace('oncare/' + window.location.search + window.location.hash);
+    if (window.location.hostname === 'connie4-beep.github.io' && window.location.pathname.endsWith('/oncare.html')) {
+      window.location.replace('oncare' + window.location.search + window.location.hash);
+    }
   </script>
-  <meta http-equiv="refresh" content="0; url=oncare/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Connie Zhang">
+  <meta property="og:title" content="OnCARE Case Study | Connie Zhang">
+  <meta property="og:description" content="An exploratory Chrome extension for trying optional interventions while people browse Instagram.">
+  <meta property="og:url" content="https://connie4-beep.github.io/main_web/oncare">
+  <meta property="og:image" content="https://connie4-beep.github.io/main_web/profile-960.jpg">
+  <meta property="og:image:alt" content="Portrait of Connie Zhang">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
-<body>
-  <p><a href="oncare/">Continue to OnCARE</a></p>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./#hero">Connie Zhang</a>
+      <nav aria-label="Primary">
+        <a href="./#projects">Projects</a>
+        <a href="./#research">Research</a>
+        <a href="./#experience">Experience</a>
+        <a href="./#about">About</a>
+        <a href="./#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <header class="case-hero" id="hero">
+      <a class="case-back" href="./#research"><span aria-hidden="true">←</span> Research</a>
+      <div class="case-heading">
+        <div>
+          <p class="eyebrow">HCI research prototype · Digital well-being</p>
+          <h1>OnCARE</h1>
+          <p class="case-deck">An exploratory Chrome extension for trying optional interventions while people browse Instagram.</p>
+        </div>
+        <dl class="case-meta">
+          <div><dt class="eyebrow">Role</dt><dd>Research and Prototyping</dd></div>
+          <div><dt class="eyebrow">Timeline</dt><dd>October 2026–present</dd></div>
+          <div><dt class="eyebrow">Status</dt><dd>Exploratory prototype</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <div class="case-layout">
+      <details class="case-toc">
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+            <li><a href="#context">Context</a></li>
+            <li><a href="#problem">Problem</a></li>
+            <li><a href="#contribution">Prototype and classifier review</a></li>
+            <li><a href="#decisions">Intervention choices</a></li>
+            <li><a href="#implementation">Rule-based signals</a></li>
+            <li><a href="#status">Evidence and limitations</a></li>
+            <li><a href="#reflection">Open research questions</a></li>
+          </ul>
+        </nav>
+      </details>
+      <article class="case-content" aria-label="OnCARE case study">
+          <section id="context" aria-labelledby="context-title">
+            <h2 id="context-title">Digital well-being decisions happen while people are browsing</h2>
+            <p>Under Professor Koustuv Saha, I worked on OnCARE, an exploratory browser extension for the moment someone encounters content on Instagram. The prototype includes warning prompts, optional filtering or blurring, and user check-ins.</p>
+          </section>
+          <section id="problem" aria-labelledby="problem-title">
+            <h2 id="problem-title">An interruption can help or get in the way</h2>
+            <p>A warning can create space to make a more intentional choice, but a poorly timed or overly frequent warning can feel intrusive. The interaction needs to leave people with a meaningful choice about what to see and how to continue.</p>
+          </section>
+          <section id="contribution" aria-labelledby="contribution-title">
+            <h2 id="contribution-title">I worked on the prototype and reviewed classifier behavior</h2>
+            <p>I contributed to research and prototyping and worked with an exploratory rule-based text classifier. I compared its behavior against existing labels for approximately 30 recovered records to understand where the rules and labels diverged.</p>
+          </section>
+          <section id="decisions" aria-labelledby="decisions-title">
+            <h2 id="decisions-title">Give people a choice at the point of interruption</h2>
+            <ul>
+              <li><strong>Offer a pause.</strong> Use a warning prompt to give someone a moment to decide how to proceed.</li>
+              <li><strong>Keep filtering optional.</strong> Allow people to choose whether to filter or blur content.</li>
+              <li><strong>Ask directly.</strong> Use a check-in to make space for people to describe their own experience.</li>
+            </ul>
+          </section>
+          <section id="implementation" aria-labelledby="implementation-title">
+            <h2 id="implementation-title">Browser interactions paired with rule-based text signals</h2>
+            <p>The Chrome extension provides the intervention interface on Instagram. The exploratory classifier uses text rules, and the comparison to recovered labels was a small review of rule behavior.</p>
+          </section>
+          <section id="status" aria-labelledby="status-title">
+            <h2 id="status-title">The prototype is at an exploratory stage</h2>
+            <p>The recovered-record review helped inspect classifier behavior on a small set. Classifier validity, the effect of the intervention on browsing choices, and how people experience the prompts still need evaluation.</p>
+          </section>
+          <section id="reflection" aria-labelledby="reflection-title">
+            <h2 id="reflection-title">When is a prompt welcome?</h2>
+            <p>I’d investigate how timing, frequency, and control over filtering affect whether people welcome or dismiss an intervention, especially when a rule flags a post they consider harmless.</p>
+          </section>
+        <p class="asset-note">Screenshots pending for the warning prompt, blur control, and check-in.</p>
+      </article>
+    </div>
+
+    <nav class="case-related" aria-label="More work">
+      <a class="text-link" href="./#research"><span aria-hidden="true">←</span> All research</a>
+      <a class="text-link" href="ur2">Next case study · UR2 TestKit <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>© Connie Zhang</span>
+      <a href="./#hero">Back to portfolio <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
 </body>
 </html>

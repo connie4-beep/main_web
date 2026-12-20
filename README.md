@@ -20,7 +20,7 @@ Add a public CV PDF or URL when available. The GitHub link is verified and the L
 
 ## Stride Club product page
 
-The feature and release descriptions in `stride-club/index.html` follow the supplied Stride Club README. The three original product screenshots in `assets/stride-club/` come from the app repository’s documentation. Use the **Development status** section to record changes in pilot availability, physical-device verification, or iOS distribution.
+The feature and release descriptions in `stride-club.html` follow the supplied Stride Club README. The three original product screenshots in `assets/stride-club/` come from the app repository’s documentation. Use the **Development status** section to record changes in pilot availability, physical-device verification, or iOS distribution.
 
 ## Existing stock dashboard
 
