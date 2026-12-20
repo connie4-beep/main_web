@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Journal Case Study | Connie Zhang</title>
+  <meta name="description" content="A photo-first food journal that explores how to make everyday tracking easier to maintain and easier to correct.">
+  <meta name="theme-color" content="#FAFAF7">
+  <link rel="canonical" href="https://connie4-beep.github.io/main_web/food-journal/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Connie Zhang">
+  <meta property="og:title" content="Food Journal Case Study | Connie Zhang">
+  <meta property="og:description" content="A photo-first food journal that explores how to make everyday tracking easier to maintain and easier to correct.">
+  <meta property="og:url" content="https://connie4-beep.github.io/main_web/food-journal/">
+  <meta property="og:image" content="https://connie4-beep.github.io/main_web/profile-960.jpg">
+  <meta property="og:image:alt" content="Portrait of Connie Zhang">
+  <link rel="stylesheet" href="../portfolio.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="../#hero">Connie Zhang</a>
+      <nav aria-label="Primary">
+        <a href="../#projects">Projects</a>
+        <a href="../#research">Research</a>
+        <a href="../#experience">Experience</a>
+        <a href="../#about">About</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <header class="case-hero" id="hero">
+      <a class="case-back" href="../#research"><span aria-hidden="true">←</span> Research</a>
+      <div class="case-heading">
+        <div>
+          <p class="eyebrow">Personal informatics · Digital Twin</p>
+          <h1>Food Journal</h1>
+          <p class="case-deck">A photo-first food journal that explores how to make everyday tracking easier to maintain and easier to correct.</p>
+        </div>
+        <dl class="case-meta">
+          <div><dt class="eyebrow">Role</dt><dd>Research Software Development</dd></div>
+          <div><dt class="eyebrow">Timeline</dt><dd>October 2026–present</dd></div>
+          <div><dt class="eyebrow">Status</dt><dd>Tracking implemented · AI integration planned</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <div class="case-layout">
+      <details class="case-toc">
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ul>
+            <li><a href="#context">Context</a></li>
+            <li><a href="#problem">Problem</a></li>
+            <li><a href="#contribution">Full-stack development</a></li>
+            <li><a href="#decisions">Tracking experience</a></li>
+            <li><a href="#implementation">Technical implementation</a></li>
+            <li><a href="#status">App and model status</a></li>
+            <li><a href="#reflection">Open research questions</a></li>
+          </ul>
+        </nav>
+      </details>
+      <article class="case-content" aria-label="Food Journal case study">
+          <section id="context" aria-labelledby="context-title">
+            <h2 id="context-title">A personal food journal in a research setting</h2>
+            <p>I independently built Food Journal’s frontend and backend in connection with research under Professor Mashfiqui Rabbi. The system lets people keep private meal photos, track meals over seven days, edit food estimates, and review entries in reports.</p>
+          </section>
+          <section id="problem" aria-labelledby="problem-title">
+            <h2 id="problem-title">Daily tracking asks people to do a lot of small tasks</h2>
+            <p>Taking a photo is quick. Describing a mixed meal and estimating portions can take more time, especially later in the day. I wanted the entry to remain usable as people added or corrected information.</p>
+          </section>
+          <section id="contribution" aria-labelledby="contribution-title">
+            <h2 id="contribution-title">I built the application and contributed to model training</h2>
+            <p>I developed the frontend and backend for meal logging, estimate editing, and reporting. Alongside the application work, I contributed to training a computer-vision model for food recognition and portion estimation.</p>
+          </section>
+          <section id="decisions" aria-labelledby="decisions-title">
+            <h2 id="decisions-title">Keep meal records private and editable</h2>
+            <ul>
+              <li><strong>Start with the meal photo.</strong> Use the private photo as a reference when someone returns to an entry.</li>
+              <li><strong>Make estimates editable.</strong> Let people adjust details when the initial estimate misses something about a food or portion.</li>
+              <li><strong>Review entries in context.</strong> Group seven days of meal records so people can see how their logging changes across the week.</li>
+            </ul>
+          </section>
+          <section id="implementation" aria-labelledby="implementation-title">
+            <h2 id="implementation-title">A full-stack journal with a separate model effort</h2>
+            <p>I used Next.js, React, and TypeScript for the application and PostgreSQL on Neon for storage. The application supports the meal records and reporting flow. The computer-vision training work is separate, and connecting it to the application is planned.</p>
+          </section>
+          <section id="status" aria-labelledby="status-title">
+            <h2 id="status-title">The journal works with demonstration estimates</h2>
+            <p>Private photos, seven-day tracking, editable estimates, and reports are implemented. The estimates shown in the application are demonstration values. Model validation and formal evaluation with users are outstanding.</p>
+          </section>
+          <section id="reflection" aria-labelledby="reflection-title">
+            <h2 id="reflection-title">When does correction become too much work?</h2>
+            <p>I’d examine which parts of logging people postpone or skip, how they decide whether to revise an estimate, and what kinds of uncertainty they want to see when model-assisted estimates become available.</p>
+          </section>
+        <p class="asset-note">Screenshots pending for the meal entry, estimate editor, and weekly report.</p>
+      </article>
+    </div>
+
+    <nav class="case-related" aria-label="More work">
+      <a class="text-link" href="../#research"><span aria-hidden="true">←</span> All research</a>
+      <a class="text-link" href="../oncare/">Next case study · OnCARE <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>© Connie Zhang</span>
+      <a href="../#hero">Back to portfolio <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
