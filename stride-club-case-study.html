@@ -61,10 +61,10 @@
       </div>
       <dl class="stride-feature-grid">
         <div><dt>Track steps, sleep, and stress</dt><dd>Enter readings manually or import steps and sleep through a supported phone health platform. Stress is self-reported.</dd></div>
-        <div><dt>Join weekly or custom challenges</dt><dd>Pool steps as a team, race friends, or aim for daily consistency. Set a custom date range and step or sleep target.</dd></div>
+        <div><dt>Join weekly or custom challenges</dt><dd>Pool steps as a team, race friends, or aim for daily consistency. Set a custom date range and a goal for total steps or minutes of sleep.</dd></div>
         <div><dt>Add friends and compare scores</dt><dd>Connect by friend code, accept challenge invitations, opt into live weekly standings, and send direct messages.</dd></div>
         <div><dt>Check in on your terms</dt><dd>Keep a mood check-in private or share it with selected friends for 24 hours. Friends can send a “Thinking of you” reply.</dd></div>
-        <div><dt>Get Android alerts and updates</dt><dd>Opt into notifications for messages, check-ins, and invites. Available signed app updates can be installed from inside the pilot.</dd></div>
+        <div><dt>Get Android alerts and updates</dt><dd>On devices with Google Play services, configured push can deliver opt-in alerts while the app is closed. Signed pilot updates are available from inside the app.</dd></div>
         <div><dt>See progress from the home screen</dt><dd>Native widgets show the last saved steps, sleep, stress, or weekly challenge progress. The iOS widgets are part of the development build.</dd></div>
       </dl>
     </section>
@@ -130,7 +130,7 @@
       </div>
       <dl class="stride-feature-grid">
         <div><dt>Reconcile health imports and manual entries</dt><dd>Companion apps can write records to Health Connect or Apple Health where supported. Stride Club reads the phone’s available totals and preserves manual corrections. Vendor accounts are outside the import path.</dd></div>
-        <div><dt>Keep background sync best effort</dt><dd>Android requests periodic checks on supported devices. Permissions, connectivity, battery policies, and companion-app sync affect freshness. A session-bound, write-only key limits the job to opted-in step scores.</dd></div>
+        <div><dt>Keep background sync best effort</dt><dd>Android requests checks about every 15 minutes on supported devices. Background reads require Android 14 SDK extension 13 or later. A session-bound, write-only key limits uploads to opted-in step scores. Connectivity, battery policies, and watch sync affect freshness.</dd></div>
         <div><dt>Handle changing scores and release updates</dt><dd>Weekly standings use each phone’s local week. Shared scores refresh on changes and reconnect. Android verifies package identity, signing certificate, version, and file hash before installing an update.</dd></div>
         <div><dt>Test scoring and sharing across profiles</dt><dd>Node tests cover scoring and imports. Browser tests exercise separate profiles, offline reload, selective sharing, and a simulated health bridge.</dd></div>
       </dl>
@@ -142,9 +142,10 @@
         <p>People can log activity or check in without creating an account. The app keeps raw daily readings local by default.</p>
       </div>
       <ul>
-        <li>Weekly totals go to accepted friends only after opt-in. Challenge standings are visible to participants in that challenge.</li>
+        <li>Opt-in weekly totals are visible to all accepted friends, including friends added later. Challenge standings are visible to participants in that challenge.</li>
+        <li>People can choose which daily readings to share with a friend. The snapshot lasts 24 hours and has its own controls for editing or stopping the share.</li>
         <li>Mood posts go to selected friends and expire after 24 hours. Prompts stay private, and people choose how to describe their mood.</li>
-        <li>The server retains up to 50 direct messages per conversation for seven days. Android notification previews omit names, moods, and message text.</li>
+        <li>The server operator can access stored messages. The server retains up to 50 messages per conversation for seven days. Android notification previews omit names, moods, and message text.</li>
         <li>People can stop sharing or remove a friend. Offline revocations take effect once the open app reconnects and the server confirms.</li>
       </ul>
     </section>
