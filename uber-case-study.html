@@ -81,8 +81,8 @@
       padding: 4px 14px;
       border-radius: var(--radius-pill);
       background: var(--accent-soft);
-      color: #2c5476;
-      border: 1px solid #cbd8e3;
+      color: var(--accent-violet);
+      border: 1px solid var(--border-card);
     }
 
     /* Meta bar */
@@ -168,7 +168,7 @@
 
     .callout-hypothesis {
       background: var(--accent-soft);
-      border: 1px solid #cbd8e3;
+      border: 1px solid var(--border-card);
     }
 
     .callout-hypothesis p:first-child {
@@ -178,8 +178,8 @@
     }
 
     .callout-howto {
-      background: #edf2f6;
-      border-left: 4px solid #66819b;
+      background: var(--accent-soft);
+      border-left: 4px solid #E69B55;
     }
 
     /* Scenario list */
@@ -449,11 +449,11 @@
   </style>
 </head>
 
-<body>
+<body class="legacy-case">
   <!-- Navigation -->
-  <nav class="navbar scrolled" id="navbar">
+  <nav class="navbar scrolled" id="navbar" aria-label="Primary">
     <div class="navbar-inner">
-      <a href="index.html" class="nav-logo">CZ</a>
+      <a href="index.html" class="nav-logo">Connie Zhang</a>
 
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>

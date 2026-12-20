@@ -2,8 +2,16 @@
    DESIGN SYSTEM — Connie Zhang Portfolio
    ============================================ */
 
-/* --- Google Fonts --- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+/* The standalone dashboard uses Space Grotesk for its headings. */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: Inter;
+  src: url('fonts/inter-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+}
 
 /* --- CSS Custom Properties --- */
 :root {
@@ -1181,4 +1189,62 @@ body {
   .experience-role {
     padding: var(--space-lg);
   }
+}
+
+/* Match the portfolio on archived write-ups while keeping the dashboard theme. */
+.legacy-case {
+  --bg-primary: #FAFAF7;
+  --bg-secondary: #fff6e3;
+  --bg-card: #fff;
+  --bg-card-hover: #fffaf0;
+  --bg-nav: #FAFAF7;
+  --text-primary: #292724;
+  --text-secondary: #5f5952;
+  --text-muted: #655d53;
+  --accent-violet: #744322;
+  --accent-blue: #744322;
+  --accent-gradient: #744322;
+  --accent-gradient-text: #744322;
+  --accent-soft: #fff6e3;
+  --border-subtle: #e5e0d7;
+  --border-card: #e5e0d7;
+  --font-heading: var(--font-body);
+}
+
+.legacy-case :focus-visible {
+  outline: 2px solid #92501e;
+  outline-offset: 4px;
+}
+
+.legacy-case .navbar.scrolled {
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.legacy-case .nav-links a::after { display: none; }
+.legacy-case .nav-links a:hover { text-decoration: underline; }
+.legacy-case .case-title { font-size: clamp(1.9rem, 4vw, 3.1rem); line-height: 1.15; }
+.legacy-case .case-page { padding-block: 5.75rem 3.5rem; }
+.legacy-case .case-hero { padding-block: 5.75rem 2rem; text-align: left; }
+.legacy-case .case-tags { justify-content: flex-start; }
+.legacy-case .case-desc { margin-inline: 0; }
+.legacy-case .case-section { padding-block: 1.35rem; border-top: 0; }
+.legacy-case .case-section-header { display: block; margin-bottom: .8rem; }
+.legacy-case .case-section h2 { font-size: clamp(1.25rem, 3vw, 1.7rem); }
+.legacy-case .case-copy { margin-left: 0; }
+.legacy-case .case-kicker, .legacy-case .case-section-number {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.legacy-case .btn-primary {
+  border-color: #F3C85C;
+  background: #F3C85C;
+  color: #292724;
+}
+
+.legacy-case .btn-primary:hover {
+  border-color: #E69B55;
+  background: #E69B55;
+  color: #292724;
 }
